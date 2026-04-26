@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAOLANA TOOLS | MEGA HUB</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Rajdhani:wght@500;700&display=swap');
+
+        :root {
+            --neon-green: #00ff88;
+            --neon-blue: #00d9ff;
+            --neon-red: #ff0055;
+            --neon-purple: #bc13fe;
+            --neon-yellow: #f3ba2f;
+            --bg-dark: #030303;
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: white;
+            font-family: 'Rajdhani', sans-serif;
+            margin: 0; padding: 0;
+            display: flex; flex-direction: column; align-items: center;
+            background-image: radial-gradient(circle at center, #111 0%, #000 100%);
+        }
+
+        header { text-align: center; padding: 50px 20px; }
+        .brand-name {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(2rem, 8vw, 3.5rem);
+            font-weight: 900; letter-spacing: 5px;
+            color: var(--neon-green);
+            text-shadow: 0 0 20px var(--neon-green);
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px var(--neon-green); }
+            to { text-shadow: 0 0 30px var(--neon-green), 0 0 60px #00ff88; }
+        }
+
+        .container { width: 95%; max-width: 900px; padding-bottom: 50px; }
+
+        .section-header {
+            font-family: 'Orbitron'; font-size: 1rem; color: var(--neon-blue);
+            margin: 40px 0 20px; text-transform: uppercase; letter-spacing: 4px;
+            text-align: center; border-bottom: 1px solid #222; padding-bottom: 10px;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 15px; padding: 20px;
+            display: flex; justify-content: space-between; align-items: center;
+            transition: 0.4s; cursor: pointer; position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover { transform: translateY(-5px); border-color: var(--neon-green); background: rgba(0, 255, 136, 0.05); }
+
+        .card-info h3 { margin: 0; font-family: 'Orbitron'; font-size: 1rem; color: #fff; }
+        .card-info p { margin: 5px 0 0; color: #888; font-size: 0.85rem; }
+
+        .card i.icon-main { font-size: 1.5rem; margin-right: 15px; color: var(--neon-green); }
+
+        .wa-small {
+            background: #25D366; color: #000; width: 40px; height: 40px;
+            border-radius: 10px; display: flex; align-items: center; justify-content: center;
+            font-size: 1.3rem; text-decoration: none; box-shadow: 0 0 10px #25D366;
+        }
+
+        .c-blue { border-left: 4px solid var(--neon-blue); }
+        .c-red { border-left: 4px solid var(--neon-red); }
+        .c-purple { border-left: 4px solid var(--neon-purple); }
+        .c-yellow { border-left: 4px solid var(--neon-yellow); }
+
+        .trust-badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
+        .badge { font-size: 0.7rem; color: var(--neon-green); border: 1px solid var(--neon-green); padding: 5px 12px; border-radius: 50px; }
+
+        .payment-box {
+            background: #000; border: 2px solid var(--neon-yellow);
+            padding: 30px; border-radius: 20px; text-align: center; margin-top: 50px;
+        }
+
+        .neon-proof-btn {
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+            text-decoration: none; color: #25D366; border: 2px solid #25D366;
+            padding: 18px; border-radius: 50px; font-weight: bold; font-size: 1.1rem;
+            animation: pulse-wa 1.5s infinite alternate; margin-top: 25px;
+        }
+
+        @keyframes pulse-wa {
+            from { box-shadow: 0 0 5px #25D366; }
+            to { box-shadow: 0 0 30px #25D366; transform: scale(1.02); }
+        }
+
+        .stats-footer {
+            width: 100%; background: #000; padding: 60px 0;
+            display: flex; justify-content: space-around; border-top: 1px solid #111;
+        }
+        .stat-box h2 { color: var(--neon-green); font-family: 'Orbitron'; font-size: 2.2rem; margin: 0; }
+        .stat-box p { color: #666; font-size: 0.8rem; margin-top: 5px; letter-spacing: 2px; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-name">Maolana Tools</div>
+        <p style="color: #444; letter-spacing: 4px;">DIGITAL EMPIRE | EST. 2026</p>
+        <br>
+        <a href="https://chat.whatsapp.com/GztKAPpiJB2Armeafd1PNI" class="badge" style="color:var(--neon-blue); border-color:var(--neon-blue); text-decoration:none; padding:10px 20px;">JOIN COMMUNITY</a>
+    </header>
+
+    <div class="container">
+
+        <div class="trust-badges">
+            <span class="badge"><i class="fas fa-shield-alt"></i> Verified Seller</span>
+            <span class="badge"><i class="fas fa-bolt"></i> Instant Access</span>
+            <span class="badge"><i class="fas fa-headset"></i> 24/7 Support</span>
+        </div>
+
+        <div class="section-header">Primary Tools (Direct Links)</div>
+        <div class="tools-grid">
+            <div class="card" onclick="playSound(); window.open('https://maolanadealer1122-spec.github.io/Maolana-Tools-/', '_blank')">
+                <div style="display:flex; align-items:center;">
+                    <i class="fas fa-microchip icon-main"></i>
+                    <div class="card-info"><h3>Gmail IP Stronger</h3><p>Pro IP Warming Tool</p></div>
+                </div>
+                <a href="https://wa.me/923095304724" class="wa-small" onclick="event.stopPropagation();"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-red" onclick="playSound(); window.open('https://maolanadealer1122-spec.github.io/Reviews-Reporting-/', '_blank')">
+                <div style="display:flex; align-items:center;">
+                    <i class="fas fa-bug icon-main" style="color:var(--neon-red)"></i>
+                    <div class="card-info"><h3>GMB Review Reporting</h3><p>Bad Review Removal Tool</p></div>
+                </div>
+                <a href="https://wa.me/923095304724" class="wa-small" style="background:var(--neon-red); box-shadow:0 0 10px var(--neon-red);"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-blue" onclick="playSound(); window.open('https://maolanadealer1122-spec.github.io/Gmail-Checker-/', '_blank')">
+                <div style="display:flex; align-items:center;">
+                    <i class="fas fa-tasks icon-main" style="color:var(--neon-blue)"></i>
+                    <div class="card-info"><h3>Gmails Checker Tool</h3><p>Fast Bulk Validator</p></div>
+                </div>
+                <a href="https://wa.me/923095304724" class="wa-small" style="background:var(--neon-blue); box-shadow:0 0 10px var(--neon-blue);"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div class="section-header">Premium Digital Services</div>
+        <div class="tools-grid">
+            <div class="card c-purple" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fab fa-instagram icon-main" style="color:var(--neon-purple)"></i><div class="card-info"><h3>Instagram Growth</h3><p>Followers, Likes & Views</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-purple" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fab fa-facebook icon-main" style="color:var(--neon-purple)"></i><div class="card-info"><h3>Facebook Panel</h3><p>Page Likes & Monetization</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-purple" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fab fa-youtube icon-main" style="color:var(--neon-purple)"></i><div class="card-info"><h3>YouTube Services</h3><p>Watchtime & Subscribers</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-purple" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fab fa-tiktok icon-main" style="color:var(--neon-purple)"></i><div class="card-info"><h3>TikTok Boost</h3><p>Followers & Organic Views</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-blue" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-robot icon-main" style="color:var(--neon-blue)"></i><div class="card-info"><h3>ChatGPT Plus</h3><p>Shared & Private Accounts</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-blue" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-crown icon-main" style="color:var(--neon-blue)"></i><div class="card-info"><h3>Canva Pro</h3><p>Lifetime Subscription</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-blue" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-tv icon-main" style="color:var(--neon-blue)"></i><div class="card-info"><h3>Netflix Premium</h3><p>4K UHD Ultra Access</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-blue" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-music icon-main" style="color:var(--neon-blue)"></i><div class="card-info"><h3>Spotify Premium</h3><p>No Ads | Offline Music</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-image icon-main"></i><div class="card-info"><h3>YouTube Thumbnail</h3><p>Viral CTR Thumbnails</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-pen-nib icon-main"></i><div class="card-info"><h3>Logo Design</h3><p>Professional Branding</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-video icon-main"></i><div class="card-info"><h3>Video Editing</h3><p>Pro Reels & YT Editing</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-yellow" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-map-marker-alt icon-main" style="color:var(--neon-yellow)"></i><div class="card-info"><h3>G-Maps Review</h3><p>Real Permanent Reviews</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-yellow" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-search icon-main" style="color:var(--neon-yellow)"></i><div class="card-info"><h3>GMB Local SEO</h3><p>Rank Your Business #1</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-yellow" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-ad icon-main" style="color:var(--neon-yellow)"></i><div class="card-info"><h3>Ad Accounts</h3><p>FB & Google Ads Credit</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-red" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fab fa-android icon-main" style="color:var(--neon-red)"></i><div class="card-info"><h3>Mod APK Hub</h3><p>All Apps Unlocked</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-red" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-gamepad icon-main" style="color:var(--neon-red)"></i><div class="card-info"><h3>Game Cheats</h3><p>Coins & Skin Unlockers</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-red" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-user-shield icon-main" style="color:var(--neon-red)"></i><div class="card-info"><h3>Premium VPNs</h3><p>Nord, Express, Surfshark</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            
+            <div class="card" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-envelope icon-main"></i><div class="card-info"><h3>Custom Domain Mail</h3><p>Business Email Setup</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-blue" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-code icon-main" style="color:var(--neon-blue)"></i><div class="card-info"><h3>Web Development</h3><p>Landing Page & Scripting</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+            <div class="card c-yellow" onclick="playSound()">
+                <div style="display:flex; align-items:center;"><i class="fas fa-mobile-alt icon-main" style="color:var(--neon-yellow)"></i><div class="card-info"><h3>OTP Services</h3><p>Global SMS Verification</p></div></div>
+                <a href="https://wa.me/923095304724" class="wa-small"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div class="payment-box">
+            <h3 style="color:var(--neon-yellow); font-family:'Orbitron'"><i class="fas fa-wallet"></i> BINANCE PAYMENT</h3>
+            <div style="background:#111; padding:15px; border-radius:12px; display:inline-block; margin-top:10px;">
+                <p style="font-size:1.2rem; margin:0;">Username: <b style="color:var(--neon-yellow)">User-20a8e</b></p>
+                <p style="font-size:1.2rem; margin:10px 0 0;">ID: <b style="color:var(--neon-yellow)">1224734321</b></p>
+            </div>
+            
+            <a href="https://wa.me/923095304724" class="neon-proof-btn" onclick="playSound()">
+                <i class="fab fa-whatsapp"></i> SEND PAID PROOF
+            </a>
+        </div>
+
+    </div>
+
+    <div class="stats-footer">
+        <div class="stat-box"><h2>1000+</h2><p>Clients</p></div>
+        <div class="stat-box"><h2>5000+</h2><p>Orders</p></div>
+        <div class="stat-box"><h2>24/7</h2><p>Support</p></div>
+    </div>
+
+    <script>
+        function playSound() {
+            const context = new (window.AudioContext || window.webkitAudioContext)();
+            const osc = context.createOscillator();
+            const gain = context.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(800, context.currentTime);
+            osc.frequency.exponentialRampToValueAtTime(10, context.currentTime + 0.1);
+            gain.gain.setValueAtTime(0.2, context.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, context.currentTime + 0.1);
+            osc.connect(gain); gain.connect(context.destination);
+            osc.start(); osc.stop(context.currentTime + 0.1);
+            if (navigator.vibrate) navigator.vibrate(50);
+        }
+    </script>
+
+</body>
+</html>
